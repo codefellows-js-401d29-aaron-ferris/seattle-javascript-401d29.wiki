@@ -1,5 +1,6 @@
 ![CF](http://i.imgur.com/7v5ASc8.png) 401 Advanced Javascript
 =============================================================
+Written 3/16/2018
 
 ### Being a developer is not knowing how to write a line of code. Thinking like a programmer requires you to be a problem solver, and being a problem solver. Of course you will have to figure out how to do it, but just jumping in and coding doesn't cut it.
 
