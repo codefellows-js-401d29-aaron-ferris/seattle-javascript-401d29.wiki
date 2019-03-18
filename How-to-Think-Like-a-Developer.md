@@ -1,8 +1,6 @@
 ![CF](http://i.imgur.com/7v5ASc8.png) 401 Advanced Javascript
 =============================================================
 
-## How to Think Like a Developer
-
 ### Being a developer is not knowing how to write a line of code. Thinking like a programmer requires you to be a problem solver, and being a problem solver. Of course you will have to figure out how to do it, but just jumping in and coding doesn't cut it.
 
 ### Problem solving is a skill, and usually one that is sought after by employers. Unless you have a plan, usually your process will look something like this
