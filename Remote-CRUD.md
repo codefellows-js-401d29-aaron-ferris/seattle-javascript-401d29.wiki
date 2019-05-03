@@ -5,7 +5,7 @@ Written 5/2/2018
 Source: Redux example of Reddit api
 
 ## Entry point: 
-###index.js
+### index.js
 * renders a root in index.html root
   
 ## Action creators and constants
