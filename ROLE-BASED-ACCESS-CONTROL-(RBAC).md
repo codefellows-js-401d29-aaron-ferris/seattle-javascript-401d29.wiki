@@ -15,3 +15,11 @@ Written 5/7/2018
   
 ### Upside of RBAC
 * Reduce the need of ADMIN work and IT support
+* Maximize operational efficiency
+* Improving compliance
+  
+### Best Practices
+* Current status: create a list of all passwords and securities physical or digital
+* Current Roles: make a roster for your team and what they do(need access to)
+* Write a policy: document your system detailed so there are no issues
+* Adapt: Your security WILL need tweaking. Constantly assess and adapt as need be. Your data is everything!
